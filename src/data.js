@@ -19,6 +19,14 @@ export const experience = [
     period: 'dez 2025 até hoje',
     place: 'São Paulo',
     current: true,
+    // Projeto em andamento, mostrado em destaque no topo do cargo
+    highlight: {
+      title: 'Agente de IA para Fiança bancária',
+      text: 'Um agente de IA que apoia o time comercial nas operações de Fiança bancária, com acesso também para o time de negócios. Ele funciona dentro do Microsoft Teams, onde as equipes já trabalham.',
+      stages: ['Experimentação', 'Desenvolvimento', 'Produção'],
+      current: 1, // índice da fase atual
+      note: 'Passou da experimentação e está sendo refinado no ambiente de desenvolvimento.',
+    },
     points: [
       'Automação de processos e relatórios de acompanhamento de produtos de crédito em Python.',
       'Manutenção e sustentação de pipelines no Databricks (PySpark e SQL) que abastecem a área de crédito.',
@@ -26,7 +34,7 @@ export const experience = [
       'Formalização de cessão de crédito, convênios, aditivos e distratos; batimento de notas fiscais com as operações para mitigar riscos.',
       'Rotinas e suporte em VBA para ferramentas internas.',
     ],
-    tags: ['Python', 'Databricks', 'PySpark', 'SQL', 'Excel/VBA', 'BI'],
+    tags: ['Python', 'Databricks', 'PySpark', 'SQL', 'Agentes de IA', 'Microsoft Teams', 'Excel/VBA', 'BI'],
   },
   {
     company: 'Bradesco',
@@ -158,7 +166,7 @@ export const skills = [
   {
     group: 'Automação e IA',
     color: 'mint',
-    items: ['Automação em Python', 'RPA', 'Machine Learning', 'Análise exploratória'],
+    items: ['Automação em Python', 'Agentes de IA', 'RPA', 'Machine Learning', 'Análise exploratória'],
   },
   {
     group: 'Processos e negócio',
@@ -198,7 +206,7 @@ export const heroSkills = [
     items: [
       ['Automação Python', 4.4],
       ['PySpark', 3.4],
-      ['Excel e VBA', 3.0],
+      ['Agentes de IA', 3.2],
       ['RPA', 2.7],
       ['Machine Learning', 2.3],
     ],

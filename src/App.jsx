@@ -119,6 +119,25 @@ function Experience() {
                 <span className="company">{job.company}</span>
               </h3>
               {job.current && <span className="badge">Atual</span>}
+              {job.highlight && (
+                <div className="ai-card">
+                  <p className="ai-kicker">Em andamento</p>
+                  <h4>{job.highlight.title}</h4>
+                  <p>{job.highlight.text}</p>
+                  <ol className="stages" aria-label="Fases do projeto">
+                    {job.highlight.stages.map((s, i) => (
+                      <li
+                        key={s}
+                        className={i < job.highlight.current ? 'done' : i === job.highlight.current ? 'now' : ''}
+                        aria-current={i === job.highlight.current ? 'step' : undefined}
+                      >
+                        {s}
+                      </li>
+                    ))}
+                  </ol>
+                  <p className="ai-note">{job.highlight.note}</p>
+                </div>
+              )}
               {job.metric && (
                 <p className="metric">
                   <span className="from">{job.metric.from}</span>

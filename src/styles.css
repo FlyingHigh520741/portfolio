@@ -544,6 +544,81 @@ h3 {
   color: var(--coral);
 }
 
+/* Projeto em andamento: agente de IA */
+.ai-card {
+  margin: 1.1rem 0 0.4rem;
+  padding: 1.4rem 1.5rem 1.3rem;
+  border-radius: 22px;
+  background: var(--ink);
+  color: var(--white);
+  box-shadow: 0 7px 0 var(--mint-d), 0 24px 40px -22px rgb(21 26 74 / 0.6);
+}
+.ai-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--mint);
+}
+.ai-kicker::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mint);
+  box-shadow: 0 0 0 4px rgb(22 199 154 / 0.25);
+}
+.ai-card h4 {
+  margin: 0.4rem 0 0;
+  font: 800 var(--t-lg) / 1.1 var(--display);
+  letter-spacing: -0.02em;
+}
+.ai-card > p:not(.ai-kicker) {
+  margin: 0.6rem 0 0;
+  color: rgb(255 255 255 / 0.8);
+}
+.stages {
+  list-style: none;
+  display: flex;
+  gap: 0.4rem;
+  padding: 0;
+  margin: 1.1rem 0 0;
+}
+.stages li {
+  flex: 1;
+  position: relative;
+  padding-top: 0.9rem;
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: rgb(255 255 255 / 0.5);
+}
+.stages li::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 6px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.15);
+}
+.stages li.done {
+  color: rgb(255 255 255 / 0.85);
+}
+.stages li.done::before {
+  background: var(--mint);
+}
+.stages li.now {
+  color: var(--white);
+}
+.stages li.now::before {
+  background: linear-gradient(90deg, var(--mint) 55%, rgb(255 255 255 / 0.15) 55%);
+}
+.ai-card > p.ai-note {
+  font-size: var(--t-sm);
+  margin-top: 0.8rem;
+}
+
 .metric {
   display: flex;
   flex-wrap: wrap;
