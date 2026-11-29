@@ -569,6 +569,12 @@ h3 {
   border-radius: 50%;
   background: var(--mint);
   box-shadow: 0 0 0 4px rgb(22 199 154 / 0.25);
+  animation: blink 1.4s ease-in-out infinite;
+}
+/* ponto "ao vivo": pisca e solta um anel que se expande */
+@keyframes blink {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgb(22 199 154 / 0.6); }
+  50% { opacity: 0.35; box-shadow: 0 0 0 7px rgb(22 199 154 / 0); }
 }
 .ai-card h4 {
   margin: 0.4rem 0 0;
@@ -613,6 +619,28 @@ h3 {
 }
 .stages li.now::before {
   background: linear-gradient(90deg, var(--mint) 55%, rgb(255 255 255 / 0.15) 55%);
+}
+/* Luz que percorre a parte preenchida das barras (concluída e em andamento) */
+.stages li.done::after,
+.stages li.now::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent 0%, rgb(255 255 255 / 0.9) 50%, transparent 100%) no-repeat;
+  background-size: 35% 100%;
+  animation: sweep 2.2s ease-in-out infinite;
+}
+.stages li.now::after {
+  width: 55%;
+  animation-delay: 1.1s; /* a luz passa de uma barra para a outra */
+}
+@keyframes sweep {
+  from { background-position: -60% 0; }
+  to { background-position: 160% 0; }
 }
 .ai-card > p.ai-note {
   font-size: var(--t-sm);
@@ -1015,5 +1043,9 @@ h3 {
   }
   * {
     transition: none !important;
+  }
+  .ai-kicker::before,
+  .stages li::after {
+    animation: none !important;
   }
 }
